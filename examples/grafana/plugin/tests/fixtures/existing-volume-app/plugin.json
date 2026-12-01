@@ -1,0 +1,16 @@
+{
+  "type": "app",
+  "name": "Existing Volume Test",
+  "id": "sarashina-existing-test-app",
+  "info": {
+    "keywords": ["test"],
+    "description": "CI fixture for a plugin that already exists in the data volume",
+    "author": { "name": "Sarashina Monitor test" },
+    "logos": { "small": "module.js", "large": "module.js" },
+    "screenshots": [],
+    "version": "1.0.0",
+    "updated": "2026-11-27"
+  },
+  "includes": [],
+  "dependencies": { "grafanaDependency": ">=12.3.3", "plugins": [] }
+}
