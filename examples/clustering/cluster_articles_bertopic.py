@@ -6,7 +6,7 @@ BERTopic のデフォルト構成(UMAP: cosine / n_neighbors=15 / min_dist=0 / 5
 トピック信号の弱い記事は自動的に外れることを期待している。
 
 確認用の出力:
-- 各クラスタのサイズ・特徴的な文字 n-gram・代表記事を標準出力に出す(sbatch のログに残る)
+- 各クラスタのサイズ・特徴的な文字 n-gram・代表記事を標準出力に出す(ジョブのログに残る)
 - クラスタ割り当てとサマリを artifacts/clusters_bertopic.json に保存する
 - 可視化用の 2 次元散布図を artifacts/umap_scatter.png と artifacts/tsne_scatter.png に保存する
   (ノイズはグレー、各クラスタの中央にクラスタ番号を表示)。

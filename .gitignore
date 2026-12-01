@@ -1,4 +1,12 @@
-__pycache__
-.venv
-
 .env
+
+.DS_Store
+
+.python-version
+.venv
+__pycache__
+
+# 検証の生成物とジョブのログ
+/examples/clustering/artifacts/
+/*.out
+/.uv-cache/

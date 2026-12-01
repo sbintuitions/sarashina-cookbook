@@ -57,7 +57,7 @@ OpenCode では、Sarashina を OpenAI 互換のカスタムプロバイダと�
       "models": {
         "sarashina3.2-mini-thinking": {
           "name": "Sarashina3.2 mini thinking",
-          "limit": { "context": 128000, "output": 32678 }
+          "limit": { "context": 128000, "output": 32768 }
         }
       }
     }
@@ -71,7 +71,7 @@ OpenCode では、Sarashina を OpenAI 互換のカスタムプロバイダと�
 - `settings.baseURL`: SarashinaサービスのAPI機能 のエンドポイントを直接指定します
 - `env`: ここに列挙した環境変数の値が、認証情報として送られます
 - `models`: 利用したいモデルを列挙します。キーは Sarashina 側のモデル名と一致させます
-- `limit.output: 32678`: OpenCode が要求する出力トークン数の既定値は、Sarashina の上限である 32678 と異なるため、API の上限に合わせてモデルごとに設定します
+- `limit.output: 32768`: OpenCode が要求する出力トークン数の既定値は、Sarashina の上限である 32768 と異なるため、API の上限に合わせてモデルごとに設定します
 
 どのプロジェクトからも利用したい場合は、同じ内容を `~/.config/opencode/opencode.json` に記述します。
 
@@ -145,14 +145,14 @@ provider add sarashina --type openai-compat \
 model add sarashina/sarashina3.2-mini-thinking \
   --name "Sarashina3.2 mini thinking" \
   --context-window 128000 \
-  --default-max-tokens 32678
+  --default-max-tokens 32768
 ```
 
 設定のポイントは次の通りです。
 
 - `provider add`: `--type` には `openai-compat` を指定します。Crush では OpenAI 自身やそのプロキシ経由の接続は `openai`、OpenAI 以外が提供する OpenAI 互換の API は `openai-compat` と使い分けます。Sarashina は後者に該当します
 - `--api-key`: `$SARASHINA_API_KEY` のようにシェルの環境変数を参照できます。crushrc は読み込み時にシェルスクリプトとして評価されるため、設定ファイルにキーの実体を書かずに済みます
-- `model add`: モデルごとに表示名やコンテキスト長を登録します。`--default-max-tokens` には、Sarashina の上限である 32678 を指定します
+- `model add`: モデルごとに表示名やコンテキスト長を登録します。`--default-max-tokens` には、Sarashina の上限である 32768 を指定します
 
 どのプロジェクトからも利用したい場合は、同じ内容を `~/.config/crush/crushrc` に記述します。登録したモデルは TUI のモデル選択から切り替えられるほか、`crush run -m sarashina/sarashina3.2-mini-thinking` のように `プロバイダID/モデルID` の形式で指定して、ワンショットで実行することもできます。
 
