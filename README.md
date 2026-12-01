@@ -31,17 +31,17 @@ Sarashina の API を初めて使う方は、まず[公式の API ドキュメ�
 
 ### RAG(検索拡張生成)
 
-- [Sarashina を利用した RAG システム実現例]()
-- [Sarashina を利用した RAG 検索精度の改善 (1/2)](https://www.sbintuitions.co.jp/blog/entry/2026/11/12/170000)
-- [Sarashina を利用した RAG 検索精度の改善 (2/2)](https://www.sbintuitions.co.jp/blog/entry/2026/11/17/170000)
+- [Sarashina を利用した RAG システム実現例](https://www.sbintuitions.co.jp/blog/entry/2026/10/27/170000) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/naive_rag)]
+- [Sarashina を利用した RAG 検索精度の改善 (1/2)](https://www.sbintuitions.co.jp/blog/entry/2026/11/12/170000) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/rag_patterns)]
+- [Sarashina を利用した RAG 検索精度の改善 (2/2)](https://www.sbintuitions.co.jp/blog/entry/2026/11/17/170000) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/rag_patterns2)]
 
-### コーディングエージェント
+### ツール連携
 
-- [Sarashina をコーディングエージェントで使う: OpenCode・Hermes Agent・Crush での利用と、サブエージェントとしての活用](https://www.sbintuitions.co.jp/blog/entry/2026/11/06/100000)
+- [Sarashina をコーディングエージェントで使う: OpenCode・Hermes Agent・Crush での利用と、サブエージェントとしての活用](https://www.sbintuitions.co.jp/blog/entry/2026/11/06/100000) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/harness)]
 
 ### テキスト埋め込み
 
-- [Sarashina3 embedding を利用した Wikipedia 記事のクラスタリング](https://www.sbintuitions.co.jp/blog/entry/2026/11/26/170000)
+- [Sarashina3 embedding を利用した Wikipedia 記事のクラスタリング](https://www.sbintuitions.co.jp/blog/entry/2026/11/26/170000) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/clustering)]
 
 ## 関連リンク
 
