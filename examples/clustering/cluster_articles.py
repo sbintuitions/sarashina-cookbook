@@ -1,7 +1,7 @@
 """embed_articles.py で保存した embedding を K-Means でクラスタリングし、結果を確認する。
 
 確認用の出力:
-- 各クラスタのサイズ・特徴的な文字 n-gram・centroid 近傍の代表記事を標準出力に出す(sbatch のログに残る)
+- 各クラスタのサイズ・特徴的な文字 n-gram・centroid 近傍の代表記事を標準出力に出す(ジョブのログに残る)
 - クラスタ割り当てと上記サマリを artifacts/clusters.json に保存する
 - PCA による 2 次元散布図を artifacts/pca_scatter.png に保存する(matplotlib がある場合)
 """
