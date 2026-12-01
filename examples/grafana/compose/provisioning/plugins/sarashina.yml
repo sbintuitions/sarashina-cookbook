@@ -1,0 +1,14 @@
+apiVersion: 1
+
+apps:
+  - type: sbintuitions-monitor-app
+    org_id: 1
+    disabled: false
+    jsonData:
+      prometheusUrl: http://prometheus:9090
+      prometheusDatasourceUid: prometheus
+      sarashinaEndpoint: https://api.sarashina.ai/v1
+      model: sarashina3.2-mini-thinking
+    secureJsonData:
+      # Grafana プロセスの環境変数から展開し、値はファイルへ書かない。
+      sarashinaApiKey: ${SARASHINA_API_KEY}

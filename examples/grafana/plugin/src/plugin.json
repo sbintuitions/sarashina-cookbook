@@ -1,0 +1,39 @@
+{
+  "$schema": "https://raw.githubusercontent.com/grafana/grafana/main/docs/sources/developers/plugins/plugin.schema.json",
+  "type": "app",
+  "name": "Sarashina Monitor",
+  "id": "sbintuitions-monitor-app",
+  "backend": true,
+  "executable": "gpx_sbintuitions-monitor-app",
+  "preload": true,
+  "info": {
+    "keywords": ["monitoring", "sarashina"],
+    "description": "SarashinaでPrometheusを調査する",
+    "author": { "name": "SB Intuitions" },
+    "logos": { "small": "img/logo.svg", "large": "img/logo.svg" },
+    "screenshots": [],
+    "version": "1.0.0",
+    "updated": "2026-11-27"
+  },
+  "includes": [
+    {
+      "type": "page",
+      "name": "Sarashina",
+      "path": "/a/sbintuitions-monitor-app/chat",
+      "addToNav": false,
+      "defaultNav": true
+    }
+  ],
+  "dependencies": { "grafanaDependency": ">=12.3.3", "plugins": [] },
+  "extensions": {
+    "addedLinks": [
+      {
+        "title": "Sarashinaで調べる",
+        "description": "パネルのPromQLとGrafana時間を右側のチャットへ引き継ぐ",
+        "targets": ["grafana/dashboard/panel/menu"],
+        "path": "/a/sbintuitions-monitor-app/chat"
+      }
+    ],
+    "addedComponents": []
+  }
+}
