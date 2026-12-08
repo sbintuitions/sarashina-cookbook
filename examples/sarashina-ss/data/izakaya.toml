@@ -1,0 +1,7 @@
+# Friday night at a small izakaya in Shibuya.
+#   uv run sarashina-ss run --scenario data/izakaya.toml --steps 200
+name = "izakaya"
+world = "Izakaya"
+personas = "izakaya-personas.jsonl"
+premise = "金曜日の夜20時。居酒屋はほぼ満席になっている"
+start_time = "2026-10-02T20:00:00"

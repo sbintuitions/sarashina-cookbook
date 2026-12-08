@@ -1,0 +1,18 @@
+{
+  "tileSize": 32,
+  "columns": 4,
+  "tiles": [
+    "coffee",
+    "desk",
+    "table",
+    "chair",
+    "sofa",
+    "whiteboard",
+    "microwave",
+    "shelf",
+    "plant",
+    "phone",
+    "crate",
+    "generic"
+  ]
+}

@@ -1,0 +1,7 @@
+# Poster session of a research workshop at a seminar house.
+#   uv run sarashina-ss run --scenario data/workshop.toml --steps 200
+name = "workshop"
+world = "PosterRoom"
+personas = "workshop-personas.jsonl"
+premise = "関東近郊の保養地にあるセミナーハウス。LLMやAIの教育への活用をテーマとした研究ワークショップが行われている。15時から18時までポスター発表、その後夕食つきの懇親会が行われる。"
+start_time = "2026-10-11T15:00:00"
