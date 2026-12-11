@@ -1,0 +1,42 @@
+# Internal material, not part of the published repo
+/references/
+/artifacts/
+/INSTRUCTION*.md
+/migration-memo.md
+
+# Local config (API keys) and simulation runs
+/config*.toml
+!/config.example.toml
+.env
+.env.*
+/data/runs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Frontend
+node_modules/
+/frontend/dist/
+*.tsbuildinfo
+npm-debug.log*
+.vite/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.log
+dialogues/**

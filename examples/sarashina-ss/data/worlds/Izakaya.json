@@ -1,0 +1,240 @@
+{
+  "name": "Izakaya",
+  "description": "渋谷の路地に残る歴史ある小さな居酒屋で、カウンター越しに厨房を眺められるワンルームの店内に四人がけテーブルを2つ配している。",
+  "default_start_time": "2026-10-02T20:00:00",
+  "width": 13,
+  "height": 10,
+  "legend": {
+    "#": {
+      "name": "wall",
+      "blocked": true,
+      "opaque": true,
+      "sprite": "wall"
+    },
+    ".": {
+      "name": "floor",
+      "blocked": false,
+      "opaque": false,
+      "sprite": "floor"
+    },
+    "+": {
+      "name": "door",
+      "blocked": false,
+      "opaque": false,
+      "sprite": "door"
+    },
+    "|": {
+      "name": "fence",
+      "blocked": true,
+      "opaque": false,
+      "sprite": "fence"
+    },
+    "-": {
+      "name": "fence",
+      "blocked": true,
+      "opaque": false,
+      "sprite": "fence"
+    }
+  },
+  "rows": [
+    "#############",
+    "#...........#",
+    "#...........#",
+    "#--------...#",
+    "#...........#",
+    "#...........#",
+    "#...........#",
+    "#...........#",
+    "#...........#",
+    "######+######"
+  ],
+  "areas": [
+    {
+      "name": "kitchen",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "w": 11,
+        "h": 2
+      },
+      "description": "カウンターの向こうに見える小さな厨房。常連向けの肴や旬の料理をここで仕上げる。"
+    },
+    {
+      "name": "counter",
+      "rect": {
+        "x": 1,
+        "y": 3,
+        "w": 11,
+        "h": 2
+      },
+      "description": "厨房と向かい合う木のカウンター席。右端の通路から店員が厨房と客席を行き来する。"
+    },
+    {
+      "name": "dining",
+      "rect": {
+        "x": 1,
+        "y": 5,
+        "w": 11,
+        "h": 4
+      },
+      "description": "四人がけテーブルが2つある客席。会社帰りの客、観光客、常連が混ざり合う庶民的な空間。"
+    }
+  ],
+  "objects": [
+    {
+      "name": "厨房のコンロ",
+      "area": "kitchen",
+      "x": 2,
+      "y": 1,
+      "description": "焼き物や煮物を作る、年季の入った業務用コンロ。",
+      "icon": "microwave"
+    },
+    {
+      "name": "調理台と酒棚",
+      "area": "kitchen",
+      "x": 6,
+      "y": 1,
+      "description": "皿、日本酒の瓶、調味料を置いた調理台兼棚。",
+      "icon": "shelf"
+    },
+    {
+      "name": "業務用冷蔵庫",
+      "area": "kitchen",
+      "x": 10,
+      "y": 1,
+      "description": "刺身、野菜、仕込み済みの肴を保管する冷蔵庫。",
+      "icon": "generic"
+    },
+    {
+      "name": "カウンター席1",
+      "area": "counter",
+      "x": 2,
+      "y": 4,
+      "description": "厨房の手仕事を間近に眺められる丸椅子。",
+      "icon": "chair"
+    },
+    {
+      "name": "カウンター席2",
+      "area": "counter",
+      "x": 4,
+      "y": 4,
+      "description": "店主と話しやすいカウンターの丸椅子。",
+      "icon": "chair"
+    },
+    {
+      "name": "カウンター席3",
+      "area": "counter",
+      "x": 6,
+      "y": 4,
+      "description": "一人飲みの常連にも観光客にも使われる席。",
+      "icon": "chair"
+    },
+    {
+      "name": "カウンター席4",
+      "area": "counter",
+      "x": 8,
+      "y": 4,
+      "description": "厨房への通路に近いカウンター端の席。",
+      "icon": "chair"
+    },
+    {
+      "name": "四人がけテーブル1",
+      "area": "dining",
+      "x": 3,
+      "y": 6,
+      "description": "長年使い込まれた、四人で囲む小さな木製テーブル。",
+      "icon": "table"
+    },
+    {
+      "name": "テーブル1の椅子・北",
+      "area": "dining",
+      "x": 3,
+      "y": 5,
+      "description": "カウンターに背を向けて座る椅子。",
+      "icon": "chair"
+    },
+    {
+      "name": "テーブル1の椅子・西",
+      "area": "dining",
+      "x": 2,
+      "y": 6,
+      "description": "四人がけテーブルの西側の椅子。",
+      "icon": "chair"
+    },
+    {
+      "name": "テーブル1の椅子・東",
+      "area": "dining",
+      "x": 4,
+      "y": 6,
+      "description": "四人がけテーブルの東側の椅子。",
+      "icon": "chair"
+    },
+    {
+      "name": "テーブル1の椅子・南",
+      "area": "dining",
+      "x": 3,
+      "y": 7,
+      "description": "入口側を向いて座る椅子。",
+      "icon": "chair"
+    },
+    {
+      "name": "四人がけテーブル2",
+      "area": "dining",
+      "x": 8,
+      "y": 6,
+      "description": "友人同士や少人数の飲み会に使われる四人用テーブル。",
+      "icon": "table"
+    },
+    {
+      "name": "テーブル2の椅子・北",
+      "area": "dining",
+      "x": 8,
+      "y": 5,
+      "description": "厨房を斜めに眺められる北側の椅子。",
+      "icon": "chair"
+    },
+    {
+      "name": "テーブル2の椅子・西",
+      "area": "dining",
+      "x": 7,
+      "y": 6,
+      "description": "四人がけテーブルの西側の椅子。",
+      "icon": "chair"
+    },
+    {
+      "name": "テーブル2の椅子・東",
+      "area": "dining",
+      "x": 9,
+      "y": 6,
+      "description": "四人がけテーブルの東側の椅子。",
+      "icon": "chair"
+    },
+    {
+      "name": "テーブル2の椅子・南",
+      "area": "dining",
+      "x": 8,
+      "y": 7,
+      "description": "入口に近い南側の椅子。",
+      "icon": "chair"
+    }
+  ],
+  "spawns": [
+    [
+      6,
+      8
+    ],
+    [
+      10,
+      2
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      8
+    ]
+  ],
+  "broadcast_zones": []
+}

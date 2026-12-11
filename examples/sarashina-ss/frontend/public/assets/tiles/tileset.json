@@ -1,0 +1,22 @@
+{
+  "tileSize": 32,
+  "columns": 4,
+  "tiles": [
+    "grass",
+    "grass_1",
+    "road",
+    "floor",
+    "tatami",
+    "wall",
+    "wall_front",
+    "door",
+    "tree",
+    "crop",
+    "sand",
+    "stone",
+    "water",
+    "fence",
+    "",
+    ""
+  ]
+}

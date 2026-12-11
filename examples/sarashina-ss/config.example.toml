@@ -1,0 +1,87 @@
+# Copy to config.toml and edit. Environment variables override:
+#   SARASHINA_SS_LLM_API_KEY, SARASHINA_SS_LLM_BASE_URL,
+#   SARASHINA_SS_LLM_CHAT_MODEL, SARASHINA_SS_LLM_EMBEDDING_MODEL,
+#   SARASHINA_SS_STORAGE_ROOT
+
+[llm]
+# OpenAI-compatible endpoint (/v1/chat/completions, /v1/embeddings).
+base_url = "https://api.sarashina.ai/v1/"
+api_key = "YOUR_API_KEY"
+chat_model = "sarashina3.2-mini-thinking"
+# Embedding model on the same endpoint. Leave unset to use a hashing
+# embedder (no API calls, poor memory retrieval).
+embedding_model = "sarashina3-embedding"
+# sarashina3-embeddingならtrue, OpenAI-compatibleなAPIならfalse
+embedding_task_type = true
+# Sent as the request's reasoning_effort ("low", "medium", ...); unset = not sent.
+# reasoning_effort = "low"
+max_tokens = 8000        # budget of calls without a task budget of their own
+timeout = 600            # seconds per HTTP request
+
+# Optional per-task overrides: base_url, api_key, chat_model, reasoning_effort
+# (inherited from [llm] when unset) and max_tokens (the task's token budget;
+# built-in defaults: act 2200, rating 300, reflection 2000, plan_agenda 600,
+# plan_hour 400; never inherited from [llm]).
+[llm.act]
+max_tokens = 4000
+
+[llm.plan_agenda]
+reasoning_effort = "medium"
+max_tokens = 2400
+
+[llm.plan_hour]
+reasoning_effort = "medium"
+max_tokens = 1600
+
+[llm.rating]
+chat_model = "sarashina3-mini"
+reasoning_effort = "low"
+max_tokens = 3000
+
+[llm.reflection]
+reasoning_effort = "medium"
+max_tokens = 4000
+
+[storage]
+# Worlds in <root>/worlds/, runs in <root>/runs/.
+root = "data"
+
+[simulation]
+# A run keeps the [simulation] values it was created with, also on resume.
+seconds_per_step = 20
+vision_radius = 8
+speech_radius = 6
+broadcast_speech = true
+birdseye_view = false            # show everyone's area, object and earshot status at each decision
+tiles_per_turn = 10
+turn_order = "shuffled"          # "fixed" | "shuffled"
+turn_order_seed = 0
+checkpoint_interval = 20
+
+# Generative-Agents-style daily plan (agenda + hourly breakdown).
+planned_architecture = true
+plan_decompose_hourly = true
+plan_premise = true              # show the run's premise in the agenda prompt
+
+# Generative-Agents-style reflection.
+agent_reflection = true
+reflection_importance_threshold = 150
+reflection_shown_insights = 0
+reflection_check_interval_steps = 10
+
+# Memory.
+observation_history_length = 15
+observation_memory = "event"     # "step" | "event"
+event_retention = 5
+event_bandwidth = 3
+memory_retrieval = true
+memory_retrieval_k = 8
+
+# Thinking carried over between decisions.
+thinking_summary = true
+thinking_summary_words = 160
+thinking_notes = true            # notes the agent writes (needs thinking_summary)
+note_queue_length = 10           # only the latest N notes are kept
+
+# Log each LLM decision's prompt/response (shown in the UI).
+log_agent_io = true

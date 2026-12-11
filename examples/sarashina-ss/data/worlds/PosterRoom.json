@@ -1,0 +1,294 @@
+{
+  "name": "PosterRoom",
+  "description": "関東近郊の保養地にあるセミナーハウスの大セミナールームで、前方の発表スペース、両側のポスター掲示スペース、中央の立食懇親会スペースからなるワンフロアの会場。",
+  "default_start_time": "2026-10-11T15:00:00",
+  "width": 30,
+  "height": 20,
+  "legend": {
+    "#": {
+      "name": "wall",
+      "blocked": true,
+      "opaque": true,
+      "sprite": "wall"
+    },
+    ".": {
+      "name": "floor",
+      "blocked": false,
+      "opaque": false,
+      "sprite": "floor"
+    },
+    "+": {
+      "name": "door",
+      "blocked": false,
+      "opaque": false,
+      "sprite": "door"
+    },
+    "|": {
+      "name": "fence",
+      "blocked": true,
+      "opaque": false,
+      "sprite": "fence"
+    },
+    "-": {
+      "name": "fence",
+      "blocked": true,
+      "opaque": false,
+      "sprite": "fence"
+    }
+  },
+  "rows": [
+    "##############################",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "##############++##############"
+  ],
+  "areas": [
+    {
+      "name": "presentation_area",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "w": 28,
+        "h": 4
+      },
+      "description": "投影スクリーンと演台を備え、口頭発表や開会挨拶に使う前方スペース。"
+    },
+    {
+      "name": "poster_gallery_west",
+      "rect": {
+        "x": 1,
+        "y": 5,
+        "w": 7,
+        "h": 10
+      },
+      "description": "西側の壁沿いにポスターボードを並べ、発表者と聴衆が対話するスペース。"
+    },
+    {
+      "name": "reception_area",
+      "rect": {
+        "x": 8,
+        "y": 5,
+        "w": 14,
+        "h": 10
+      },
+      "description": "中央に立食テーブルを配置し、ポスター発表の合間に懇親会を行う開放的なスペース。"
+    },
+    {
+      "name": "poster_gallery_east",
+      "rect": {
+        "x": 22,
+        "y": 5,
+        "w": 7,
+        "h": 10
+      },
+      "description": "東側の壁沿いにポスターボードを並べた発表・質疑スペース。"
+    },
+    {
+      "name": "entrance_refreshments",
+      "rect": {
+        "x": 1,
+        "y": 15,
+        "w": 28,
+        "h": 4
+      },
+      "description": "入口付近の受付と飲み物の提供コーナーで、会場内の他のスペースと壁なくつながっている。"
+    }
+  ],
+  "objects": [
+    {
+      "name": "projection_screen",
+      "area": "presentation_area",
+      "x": 14,
+      "y": 1,
+      "description": "発表スライドやタイムテーブルを映す大型投影スクリーン。",
+      "icon": "whiteboard"
+    },
+    {
+      "name": "presenter_console",
+      "area": "presentation_area",
+      "x": 5,
+      "y": 2,
+      "description": "発表用ノートパソコンとプロジェクター接続機器を置いた操作卓。",
+      "icon": "desk"
+    },
+    {
+      "name": "lectern",
+      "area": "presentation_area",
+      "x": 15,
+      "y": 3,
+      "description": "開会挨拶と口頭発表に使う演台。",
+      "icon": "generic"
+    },
+    {
+      "name": "av_shelf",
+      "area": "presentation_area",
+      "x": 26,
+      "y": 2,
+      "description": "予備のケーブル、ポインター、音響機器を収納した棚。",
+      "icon": "shelf"
+    },
+    {
+      "name": "west_poster_board_1",
+      "area": "poster_gallery_west",
+      "x": 2,
+      "y": 6,
+      "description": "研究ポスターをピンで掲示する移動式ボード。",
+      "icon": "whiteboard"
+    },
+    {
+      "name": "west_poster_board_2",
+      "area": "poster_gallery_west",
+      "x": 2,
+      "y": 10,
+      "description": "合宿参加者の発表ポスターが掲示されたボード。",
+      "icon": "whiteboard"
+    },
+    {
+      "name": "west_poster_board_3",
+      "area": "poster_gallery_west",
+      "x": 5,
+      "y": 13,
+      "description": "質問用の付箋と筆記具を添えたポスターボード。",
+      "icon": "whiteboard"
+    },
+    {
+      "name": "east_poster_board_1",
+      "area": "poster_gallery_east",
+      "x": 27,
+      "y": 6,
+      "description": "研究ポスターを掲示する移動式ボード。",
+      "icon": "whiteboard"
+    },
+    {
+      "name": "east_poster_board_2",
+      "area": "poster_gallery_east",
+      "x": 27,
+      "y": 10,
+      "description": "発表者の横で聴衆が質問できるよう通路側に向けたボード。",
+      "icon": "whiteboard"
+    },
+    {
+      "name": "east_poster_board_3",
+      "area": "poster_gallery_east",
+      "x": 24,
+      "y": 13,
+      "description": "ポスター番号と発表者名を表示した掲示ボード。",
+      "icon": "whiteboard"
+    },
+    {
+      "name": "standing_table_northwest",
+      "area": "reception_area",
+      "x": 11,
+      "y": 8,
+      "description": "軽食や飲み物を置いて囲める中央の立食テーブル。",
+      "icon": "table"
+    },
+    {
+      "name": "standing_table_northeast",
+      "area": "reception_area",
+      "x": 18,
+      "y": 8,
+      "description": "懇親会の参加者が少人数で話せる丸い立食テーブル。",
+      "icon": "table"
+    },
+    {
+      "name": "standing_table_southwest",
+      "area": "reception_area",
+      "x": 11,
+      "y": 12,
+      "description": "ポスター発表者と聴衆が歓談するための立食テーブル。",
+      "icon": "table"
+    },
+    {
+      "name": "standing_table_southeast",
+      "area": "reception_area",
+      "x": 18,
+      "y": 12,
+      "description": "飲み物や小皿を置ける中央の立食テーブル。",
+      "icon": "table"
+    },
+    {
+      "name": "reception_desk",
+      "area": "entrance_refreshments",
+      "x": 5,
+      "y": 16,
+      "description": "名札、プログラム、発表順の一覧を置いた受付卓。",
+      "icon": "desk"
+    },
+    {
+      "name": "buffet_table",
+      "area": "entrance_refreshments",
+      "x": 21,
+      "y": 16,
+      "description": "フィンガーフード、紙皿、ナプキンを並べた配膳卓。",
+      "icon": "table"
+    },
+    {
+      "name": "coffee_machine",
+      "area": "entrance_refreshments",
+      "x": 27,
+      "y": 16,
+      "description": "懇親会と発表の合間に温かい飲み物を提供するコーヒーマシン。",
+      "icon": "coffee"
+    },
+    {
+      "name": "entrance_sofa",
+      "area": "entrance_refreshments",
+      "x": 2,
+      "y": 17,
+      "description": "到着した参加者が荷物を整理したり待ち合わせたりするソファ。",
+      "icon": "sofa"
+    },
+    {
+      "name": "entrance_plant",
+      "area": "entrance_refreshments",
+      "x": 28,
+      "y": 18,
+      "description": "セミナーハウスの入口らしい観葉植物。",
+      "icon": "plant"
+    }
+  ],
+  "spawns": [
+    [
+      15,
+      17
+    ],
+    [
+      16,
+      17
+    ],
+    [
+      9,
+      9
+    ],
+    [
+      20,
+      13
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      25,
+      8
+    ]
+  ],
+  "broadcast_zones": []
+}
