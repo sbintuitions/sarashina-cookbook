@@ -1,0 +1,9 @@
+# キーは絶対にコミットしない
+.env
+.env.tmp.*
+
+.venv/
+__pycache__/
+*.egg-info/
+build/
+dist/
