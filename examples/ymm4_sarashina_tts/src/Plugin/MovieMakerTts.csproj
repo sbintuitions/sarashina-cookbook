@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- YMM4 v4.58 は net11.0。YMM4 の更新で変わりうる(YukkuriMovieMaker.runtimeconfig.json の tfm を確認) -->
+    <TargetFramework>net11.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>MovieMakerTts</AssemblyName>
+    <RootNamespace>MovieMakerTts</RootNamespace>
+    <!-- pdb にソースのフルパスを含めない(公開のため) -->
+    <PathMap>$(MSBuildThisFileDirectory)=.</PathMap>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- WPF のプロジェクトでは、これらが暗黙の using に入らない -->
+    <Using Include="System.IO" />
+    <Using Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Core は別 DLL にせず、このプラグインの DLL に直接含める(プラグインの読み込みを 1 ファイルで済ませるため) -->
+    <Compile Include="../Core/**/*.cs" Exclude="../Core/obj/**;../Core/bin/**" LinkBase="Core" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- YMM4 の DLL は参照だけ(Private=false で出力にコピーしない)。plugin/lib/ は公開しない。 -->
+    <Reference Include="YukkuriMovieMaker.Plugin">
+      <HintPath>../../lib/YukkuriMovieMaker.Plugin.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="YukkuriMovieMaker.Controls">
+      <HintPath>../../lib/YukkuriMovieMaker.Controls.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

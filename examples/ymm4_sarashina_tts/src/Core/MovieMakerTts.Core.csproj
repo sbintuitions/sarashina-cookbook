@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- YMM4 に依存しない層。Mac で単体テストする。Plugin 層はこのフォルダのソースを直接コンパイルに含める(1 つの DLL にするため)。 -->
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>MovieMakerTts.Core</RootNamespace>
+  </PropertyGroup>
+</Project>
