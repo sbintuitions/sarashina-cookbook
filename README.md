@@ -38,7 +38,7 @@ Sarashina の API を初めて使う方は、まず[公式の API ドキュメ�
 ### ツール連携
 
 - [Sarashina をコーディングエージェントで使う: OpenCode・Hermes Agent・Crush での利用と、サブエージェントとしての活用](https://www.sbintuitions.co.jp/blog/entry/2026/11/06/100000) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/harness)]
-- [Sarashina × Prometheus / Grafanaで監視するぞ](https://www.sbintuitions.co.jp/blog/entry/2026/12/01/120020) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/graphana)]
+- [Sarashina × Prometheus / Grafanaで監視するぞ](https://www.sbintuitions.co.jp/blog/entry/2026/12/01/120020) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/graana)]
 
 ### テキスト埋め込み
 
