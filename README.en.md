@@ -31,12 +31,31 @@ If you are new to the Sarashina API, we recommend starting with the quickstart i
 
 ### RAG (Retrieval-Augmented Generation)
 
-- [Example of building a RAG system with Sarashina]()
-- [Improving RAG Retrieval Accuracy with Sarashina (1/2)](https://www.sbintuitions.co.jp/blog/entry/2026/11/12/170000)
+- [Building a RAG System with Sarashina](https://www.sbintuitions.co.jp/blog/entry/2026/10/27/170000) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/naive_rag)]
+- [Improving RAG Retrieval Accuracy with Sarashina (1/2)](https://www.sbintuitions.co.jp/blog/entry/2026/11/12/170000) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/rag_patterns)]
+- [Improving RAG Retrieval Accuracy with Sarashina (2/2)](https://www.sbintuitions.co.jp/blog/entry/2026/11/17/170000) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/rag_patterns2)]
 
-### Coding Agents
+### Tool Integration
 
-- [Using Sarashina with Coding Agents: OpenCode, Hermes Agent, and Crush Integrations and Use as a Subagent](https://www.sbintuitions.co.jp/blog/entry/2026/11/06/100000)
+- [Using Sarashina in Coding Agents: OpenCode, Hermes Agent, Crush, and Subagent Workflows](https://www.sbintuitions.co.jp/blog/entry/2026/11/06/100000) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/harness)]
+- [Monitoring Sarashina with Prometheus and Grafana](https://www.sbintuitions.co.jp/blog/entry/2026/12/01/120020) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/grafana)]
+
+### Text Embeddings
+
+- [Clustering Wikipedia Articles Using Sarashina3 Embeddings](https://www.sbintuitions.co.jp/blog/entry/2026/11/26/170000) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/clustering)]
+
+### Application Development
+
+- [Building an (Almost) All-in-One RSS Reader Powered by the Sarashina API](https://www.sbintuitions.co.jp/blog/entry/2026/12/04/110843) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/rss_reader)]
+- [Building a DIY Smart Speaker with Raspberry Pi × Sarashina: Can It Understand You Without Explicit Commands?](https://www.sbintuitions.co.jp/blog/entry/2026/12/21/115533) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/smart_speaker)]
+
+### Text-to-Speech (TTS) / Multimodal
+
+- [Using Sarashina3.2 TTS for Yukkuri Video Creation](https://www.sbintuitions.co.jp/blog/entry/2026/12/25/093052) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/ymm4_sarashina_tts)]
+
+### Simulation / Agents
+
+- [Social Simulation Experiments Using Sarashina](https://www.sbintuitions.co.jp/blog/entry/2026/12/08/000449) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/sarashina-ss)]
 
 ## Links
 
