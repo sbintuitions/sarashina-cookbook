@@ -47,7 +47,7 @@ Sarashina の API を初めて使う方は、まず[公式の API ドキュメ�
 ### アプリケーション開発
 
 - [Sarashina API (ほぼ) 全部入りのRSSリーダーを作ってみた](https://www.sbintuitions.co.jp/blog/entry/2026/12/04/110843) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/rss_reader)]
-- [Raspberry Pi × Sarashina でスマートスピーカーを自作する: 命令しなくても、察してくれるのか](https://www.sbintuitions.co.jp/blog/entry/2026/12/21/115533) [code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/smart_speaker)
+- [Raspberry Pi × Sarashina でスマートスピーカーを自作する: 命令しなくても、察してくれるのか](https://www.sbintuitions.co.jp/blog/entry/2026/12/21/115533) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/smart_speaker)]
 
 ### 音声合成（TTS） / マルチモーダル
 
