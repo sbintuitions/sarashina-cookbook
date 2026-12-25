@@ -38,7 +38,7 @@ Sarashina の API を初めて使う方は、まず[公式の API ドキュメ�
 ### ツール連携
 
 - [Sarashina をコーディングエージェントで使う: OpenCode・Hermes Agent・Crush での利用と、サブエージェントとしての活用](https://www.sbintuitions.co.jp/blog/entry/2026/11/06/100000) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/harness)]
-- [Sarashina × Prometheus / Grafanaで監視するぞ](https://www.sbintuitions.co.jp/blog/entry/2026/12/01/120020) [code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/graphana)
+- [Sarashina × Prometheus / Grafanaで監視するぞ](https://www.sbintuitions.co.jp/blog/entry/2026/12/01/120020) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/graphana)]
 
 ### テキスト埋め込み
 
@@ -46,16 +46,16 @@ Sarashina の API を初めて使う方は、まず[公式の API ドキュメ�
 
 ### アプリケーション開発
 
-- [Sarashina API (ほぼ) 全部入りのRSSリーダーを作ってみた](https://www.sbintuitions.co.jp/blog/entry/2026/12/04/110843) [code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/rss_reader)
+- [Sarashina API (ほぼ) 全部入りのRSSリーダーを作ってみた](https://www.sbintuitions.co.jp/blog/entry/2026/12/04/110843) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/rss_reader)]
 - [Raspberry Pi × Sarashina でスマートスピーカーを自作する: 命令しなくても、察してくれるのか](https://www.sbintuitions.co.jp/blog/entry/2026/12/21/115533) [code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/smart_speaker)
 
 ### 音声合成（TTS） / マルチモーダル
 
-- [ゆっくり動画作成にSarashina3.2 TTSを使うよ](https://www.sbintuitions.co.jp/blog/entry/2026/12/25/093052) [code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/ymm4_sarashina_tts)
+- [ゆっくり動画作成にSarashina3.2 TTSを使うよ](https://www.sbintuitions.co.jp/blog/entry/2026/12/25/093052) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/ymm4_sarashina_tts)]
 
 ### シミュレーション / エージェント
 
-- [Sarashinaを用いた社会シミュレーション実験](https://www.sbintuitions.co.jp/blog/entry/2026/12/08/000449) [code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/sarashina-ss)
+- [Sarashinaを用いた社会シミュレーション実験](https://www.sbintuitions.co.jp/blog/entry/2026/12/08/000449) [[code](https://github.com/sbintuitions/sarashina-cookbook/tree/master/examples/sarashina-ss)]
 
 ## 関連リンク
 
